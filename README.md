@@ -1,26 +1,22 @@
-### Hi there
-* I am Prince Gupta, Software Engineer at Rubrik currently.
-* I have previously interned at Google, Mercari, Sharechat as backend developer and at codechef as fullstack.
+### Prince Gupta
 
-### Some languages I'm familiar with
-* C++
-* Golang
-* Rust
-* Javascript/Typescript
-* Java
-* C
-* Python
-* Haskell
+I work on correctness, reliability and storage systems: the bugs that only
+show up after a crash, during a partition, or when two things happen in the
+wrong order. Software engineer at Rubrik.
 
-### Some things I like to do
-* Low level programming, especially OS related.
-* Backend development of distributed systems that scale.
-* Casual Full stack development
-* Graphics programming in OpenGL.
-* Competitive Programming, I am/was an active participant in Codechef, Codeforces and Atcoder. My handler is `codemastercpp` in all these sites.
-* Deep Learning, I love to explore the inner working of different type of neural networks and models.
+**[go-dst-kit](https://github.com/prince776/go-dst-kit)** is deterministic
+simulation testing for ordinary Go code. A whole cluster runs in one process
+under crashes, power loss, partitions and disk errors; one seed decides every
+choice, so a failing seed replays step for step.
+[Docs and quickstart](https://go-dst-kit.prince776.dev) ·
+[case studies](https://go-dst-kit.prince776.dev/case-studies/) of running it
+on real systems.
 
-### Connect with me
-- 💬 Feel free to ask for any help in any of the above things, I will definitely try to help.
+**Writing:** [prince776.dev](https://prince776.dev) · **Videos:**
+[YouTube](https://www.youtube.com/@codemastercpp)
 
-- 📫 How to reach me: Connect with me on [linkedin](https://www.linkedin.com/in/prince-776/) or on [github](https://github.com/prince776).
+Mostly Go, C++ and Rust. Before Rubrik I interned at Google, Mercari and
+ShareChat (backend) and CodeChef (full stack). Competitive programmer as
+`codemastercpp` on Codeforces, CodeChef and AtCoder.
+
+[X](https://x.com/princeguptatwt) · [LinkedIn](https://www.linkedin.com/in/prince776/)
